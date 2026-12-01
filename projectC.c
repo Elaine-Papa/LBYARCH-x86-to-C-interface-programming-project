@@ -18,20 +18,22 @@ int main(){
 	for(int i = 0; i<n; i++)
 		vec1[i] = 9.99999
 	for(int i = 0; i<n; i++)
-		vec1[i] = 9.99999
+		vec2[i] = 9.99999
 	*/
 	
 	//double* sdota = (int*)malloc(4*sizeof(int));
-	double sdotA, sdotC;
-	
-	//Asm programming
-	asm_dotproduct(n, vec1, vec2, &sdotA);
+	double sdotA=0.0, sdotC=0.0;
 	
 	//sanity check C programming calcu
 	for(int i=0; i<n; i++)
 		sdotC += vec1[i] * vec2[i];
 	
-	printf("sdotA: %lf \nsdotC: %lf", &sdotA, &sdotC);
+	//Asm programming
+	asm_dotproduct(n, vec1, vec2, &sdotA);
+	
+	
+	
+	printf("sdotA: %lf \nsdotC: %lf", sdotA, sdotC);
 	/*for(int i = 0; i<n; i++)
 		printf("%d ", vec3[i]);
 	*/
