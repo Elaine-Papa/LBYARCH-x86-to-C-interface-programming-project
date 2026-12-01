@@ -1,6 +1,6 @@
 #include <stdio.h>
 #include <stdlib.h>
-extern void asmvecsub(int n, int* vec1, int* vec2, int* vec3);
+extern void asm_dotproduct(int n, double* vec1, double* vec2, double* sdotA);
 
 int main(){
 	
@@ -25,14 +25,13 @@ int main(){
 	double sdotA, sdotC;
 	
 	//Asm programming
-	asmvecsub(n, vec1, vec2, vec3);
+	asm_dotproduct(n, vec1, vec2, &sdotA);
 	
 	//sanity check C programming calcu
-	for(int i=0, n>=i, i++){
-		sdotC += vec1[i] * vec2[i]
-	}
+	for(int i=0; i<n; i++)
+		sdotC += vec1[i] * vec2[i];
 	
-	printf("sdotA: %lf \nsdotC: %lf", sdotA, sdotB);
+	printf("sdotA: %lf \nsdotC: %lf", &sdotA, &sdotC);
 	/*for(int i = 0; i<n; i++)
 		printf("%d ", vec3[i]);
 	*/
