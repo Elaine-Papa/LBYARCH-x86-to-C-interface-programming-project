@@ -1,4 +1,4 @@
-<img width="547" height="905" alt="image" src="https://github.com/user-attachments/assets/3c305f0d-57fd-431e-b026-4294128a170a" /># LBYARCH-x86-to-C-interface-programming-project
+# LBYARCH-x86-to-C-interface-programming-project
 
 
 HOW TO USE
@@ -65,6 +65,7 @@ Through this we can observe that the code ran in assembly is faster than the one
 
 II. & III Screenshots
 Since the correctness check of the C code and the ASM code is the same, we will just provide one screenshot for both of them
+<img width="547" height="905" alt="image" src="https://github.com/user-attachments/assets/3c305f0d-57fd-431e-b026-4294128a170a" />
 
 IV. Video
 https://drive.google.com/file/d/1nRvXZStNKMZluRidHKzxEH85COxcs8-L/view?usp=sharing
