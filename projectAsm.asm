@@ -1,3 +1,4 @@
+; BALCRUZ, FRANCIS EMMANUEL P. / PAPA, ANNA DRANELINE M.
 section .data
 temp dq 0.0
 section .text
